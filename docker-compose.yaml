@@ -1,0 +1,11 @@
+services:
+    db:
+      image: postgres:16
+      container_name: pg_pritani_db
+      environment:
+        POSTGRES_USER: muhless
+        POSTGRES_PASSWORD: MUHLESS717GG
+        POSTGRES_DB: pg_pritani
+      ports:
+        - "5433:5432"
+      restart: unless-stopped
